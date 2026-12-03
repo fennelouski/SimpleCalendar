@@ -1,7 +1,11 @@
-export const metadata = {
-  title: 'Calendar Play privacy policy',
-  description: 'How Calendar Play handles saved events and optional online features.',
-};
+import { shareMetadata } from '../share-metadata'
+
+export const metadata = shareMetadata(
+  '/privacy',
+  'Calendar Play privacy policy',
+  'How Calendar Play handles saved events and optional online features.',
+  'Calendar Play privacy share card with a calendar over a sunset landscape.',
+)
 
 export default function PrivacyPage() {
   return (

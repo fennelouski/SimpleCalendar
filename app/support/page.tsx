@@ -1,8 +1,11 @@
-export const metadata = {
-  title: "Calendar Play – Support",
-  description:
-    "Get help with Calendar Play by 100 Apps Studio. Contact support@100apps.studio."
-};
+import { shareMetadata } from '../share-metadata'
+
+export const metadata = shareMetadata(
+  '/support',
+  'Calendar Play – Support',
+  'Get help with Calendar Play by 100 Apps Studio. Contact support@100apps.studio.',
+  'Calendar Play support share card with a calendar over a sunset landscape.',
+)
 
 const SUPPORT_EMAIL = "support@100apps.studio";
 

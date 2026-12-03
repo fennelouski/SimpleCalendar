@@ -1,8 +1,11 @@
-export const metadata = {
-  title: "Calendar Play — Smart, delightful calendar for iOS and tvOS",
-  description:
-    "Calendar Play brings a beautiful calendar with agenda, themes, holidays, weather hints, and more."
-};
+import { shareMetadata } from './share-metadata'
+
+export const metadata = shareMetadata(
+  '/',
+  'Calendar Play — Smart, delightful calendar for iOS and tvOS',
+  'Calendar Play brings a beautiful calendar with agenda, themes, holidays, weather hints, and more.',
+  'Calendar Play app icon and a sample month grid over a sunset landscape.',
+)
 
 export default function HomePage() {
   return (
